@@ -1,4 +1,4 @@
-# Coolify build: compile the Vite application with the pinned Node 24 LTS
+# Coolify build: compile the Vite application with the pinned Node 26 LTS
 # toolchain, then serve only the generated production files with Node.
 FROM node:26.15.0-alpine3.25@sha256:86e5f875d14818ce8131f24a3e8936c20694140045b8f03b645e60534852424e AS build
 
@@ -16,8 +16,8 @@ ENV NODE_ENV=production
 ENV PORT=8080
 ENV PUBLIC_ORIGIN=https://www.bsc70linz.at
 
-COPY --from=build /app/dist ./dist
-COPY server/coolify.mjs ./server/coolify.mjs
+COPY --chown=node:node --from=build /app/dist ./dist
+COPY --chown=node:node server/coolify.mjs ./server/coolify.mjs
 
 EXPOSE 8080
 HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \

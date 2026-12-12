@@ -6,7 +6,7 @@ kann ein PDF mit jsPDF erzeugen.
 
 ## Entwicklung und Prüfung
 
-Node.js **24 LTS, mindestens 24.22.1**, verwenden (siehe `engines` in `package.json`).
+Die Coolify-Images und `.nvmrc` verwenden **Node.js 26.15.0 LTS**. Lokale Builds unterstützen auch Node.js 24 LTS ab 24.22.1.
 
 ```sh
 nvm install # optional, liest .nvmrc
