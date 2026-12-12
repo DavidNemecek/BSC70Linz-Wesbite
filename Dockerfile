@@ -1,6 +1,6 @@
 # Coolify build: compile the Vite application with the pinned Node 24 LTS
 # toolchain, then serve only the generated production files with Node.
-FROM node:24.22.1-alpine AS build
+FROM node:26.15.0-alpine3.25@sha256:86e5f875d14818ce8131f24a3e8936c20694140045b8f03b645e60534852424e AS build
 
 WORKDIR /app
 COPY package.json package-lock.json ./
@@ -9,7 +9,7 @@ RUN npm ci --ignore-scripts --no-audit --no-fund
 COPY . .
 RUN npm run build
 
-FROM node:24.22.1-alpine
+FROM node:26.15.0-alpine3.25@sha256:86e5f875d14818ce8131f24a3e8936c20694140045b8f03b645e60534852424e
 
 WORKDIR /app
 ENV NODE_ENV=production
