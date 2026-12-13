@@ -50,8 +50,8 @@ Browserprüfung.
 
 ## Abhängigkeiten und Sicherheit
 
-Den Prüfstand und begründete Versionsausnahmen dokumentiert
-[die Sicherheitsprüfung vom 25. Oktober 2026](security/dependencies-2026-10-25.md).
+Den aktuellen Prüfstand und begründete Versionsausnahmen dokumentiert
+[die Sicherheitsprüfung vom 13. Dezember 2026](security/dependencies-2026-12-13.md).
 Bei Updates sowohl `package.json` als auch `package-lock.json` aktualisieren,
 danach Installation, Lint, Build, beide Audits und Browserfunktionen prüfen.
 Major-Upgrades zusätzlich gegen die jeweiligen Migrationshinweise prüfen.
